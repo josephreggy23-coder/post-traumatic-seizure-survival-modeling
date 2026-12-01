@@ -1,5 +1,7 @@
 <!-- umbrella-banner -->
-<p align="center"><img src=".github/banner.png" alt="Electrophysiological Survival Modeling of Seizure Susceptibility After Brain Injury" width="100%"><br><sub>Banner: EEG recording photo by Laurens R. Krol, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and desaturated.</sub></p>
+<p align="center"><img src=".github/banner-bw.png" alt="Electrophysiological Survival Modeling of Seizure Susceptibility After Brain Injury" width="100%"><br><sub>Banner: EEG recording photo by Laurens R. Krol, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and desaturated.</sub></p>
+<!-- /umbrella-banner -->
+
 <!-- /umbrella-banner -->
 
 # Electrophysiological prediction of seizure susceptibility during the latent period after traumatic brain injury in larval zebrafish
