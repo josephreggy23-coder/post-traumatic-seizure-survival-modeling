@@ -1,3 +1,6 @@
+<!-- umbrella-banner -->
+<p align="center"><img src=".github/banner.png" alt="Seizure Latency After Injury: predict track" width="100%"></p>
+
 # Electrophysiological prediction of seizure susceptibility during the latent period after traumatic brain injury in larval zebrafish
 
 **A survival analysis of latency to pentylenetetrazol-evoked stage III seizure following graded weight-drop injury, using local field potential markers of excitation–inhibition balance and critical slowing.**
