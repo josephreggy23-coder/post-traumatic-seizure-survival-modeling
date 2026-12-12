@@ -2,12 +2,6 @@
 <p align="center"><img src=".github/banner-figure.png" alt="Electrophysiological Survival Modeling of Seizure Susceptibility After Brain Injury" width="100%"></p>
 <!-- /umbrella-banner -->
 
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
 # Electrophysiological prediction of seizure susceptibility during the latent period after traumatic brain injury in larval zebrafish
 
 **A survival analysis of latency to pentylenetetrazol-evoked stage III seizure following graded weight-drop injury, using local field potential markers of excitation–inhibition balance and critical slowing.**
