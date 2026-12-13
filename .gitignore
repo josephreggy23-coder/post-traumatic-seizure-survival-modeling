@@ -9,6 +9,9 @@ build/
 .venv/
 venv/
 .pytest_cache/
+.tox/
+.nox/
+.hypothesis/
 .coverage
 htmlcov/
 .DS_Store
