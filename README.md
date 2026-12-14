@@ -474,7 +474,7 @@ docs/model_framework.png       Figure 1
 ### 7.2 Reproduction
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 python run_analysis.py
 ```
 
