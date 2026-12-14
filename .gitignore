@@ -31,5 +31,3 @@ coverage.xml
 # Editor and test caches
 *.swp
 desktop.ini
-.hypothesis/
-.tox/
