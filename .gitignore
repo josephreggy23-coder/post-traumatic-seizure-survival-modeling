@@ -31,3 +31,7 @@ coverage.xml
 # Editor and test caches
 *.swp
 desktop.ini
+
+# Office / LibreOffice lock files
+~$*.docx
+.~lock.*#
