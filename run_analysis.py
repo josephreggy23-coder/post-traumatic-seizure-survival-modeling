@@ -1,8 +1,8 @@
 """Entry point: run the whole analysis and write the two output artifacts.
 
-    python run_analysis.py                 # full run, 1000 permutations
+    python run_analysis.py                     # full run, 1000 permutations
     python run_analysis.py --permutations 50   # quick smoke run
-    python run_analysis.py --no-permutations
+    python run_analysis.py --no-permutations   # skip the permutation null
     python run_analysis.py --bootstrap 500     # fewer bootstrap resamples
     python run_analysis.py --workers 4         # parallel permutation processes
 """
