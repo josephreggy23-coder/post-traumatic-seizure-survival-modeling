@@ -484,6 +484,8 @@ The analysis was run with Python 3.14 (see Section 2.9.7 for exact package versi
 python run_analysis.py --permutations 50 --bootstrap 500
 ```
 
+Every run writes to `results/`, so a rapid pass overwrites the committed full-run outputs; restore them with `git checkout -- results/`.
+
 Use `--no-permutations` to skip the permutation null entirely, and `--workers N` to set the number of parallel permutation processes (default: CPU count minus one).
 
 Verification of the leakage guards, survival-data invariants, solver equivalence, and reporting logic (196 tests):
