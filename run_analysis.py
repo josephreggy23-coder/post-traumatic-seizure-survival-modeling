@@ -15,7 +15,6 @@ import time
 import warnings
 from collections import Counter
 
-
 warnings.filterwarnings("ignore")
 
 from pte import config as C          # noqa: E402
@@ -24,12 +23,14 @@ from pte import questions as Q       # noqa: E402
 
 
 def _log(msg, t0=None):
+    """Print a timestamped message, with seconds elapsed since t0 if given."""
     stamp = f"[{time.strftime('%H:%M:%S')}]"
     extra = f"  ({time.time() - t0:.1f}s)" if t0 else ""
     print(f"{stamp} {msg}{extra}", flush=True)
 
 
 def main(argv=None):
+    """Parse options, run the full analysis, and write the results/ outputs."""
     ap = argparse.ArgumentParser(description="Run the full PTE survival analysis and write results/.")
     ap.add_argument("--permutations", type=int, default=C.N_PERMUTATIONS,
                     help="permutation-null iterations (default: %(default)s)")
