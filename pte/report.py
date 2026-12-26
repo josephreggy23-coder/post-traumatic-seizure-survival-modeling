@@ -15,6 +15,7 @@ from . import config as C
 
 
 def _packages() -> dict:
+    """Return the versions of the packages the analysis depends on."""
     import importlib
     out = {"python": sys.version.split()[0], "platform": platform.platform()}
     for m in ("numpy", "pandas", "scipy", "lifelines", "matplotlib",
@@ -27,6 +28,7 @@ def _packages() -> dict:
 
 
 def _git_commit() -> str | None:
+    """Return the current git commit hash, or None if it is unavailable."""
     try:
         return subprocess.run(
             ["git", "rev-parse", "HEAD"], cwd=C.ROOT, capture_output=True,
@@ -108,6 +110,7 @@ def write_json(results: dict, path):
 # Flat metrics table
 # --------------------------------------------------------------------
 def _row(question, metric, value, lo=None, hi=None, unit="", note=""):
+    """Build one row of the metrics table."""
     return {
         "question": question, "metric": metric, "value": value,
         "ci_low": lo, "ci_high": hi, "unit": unit, "note": note,
